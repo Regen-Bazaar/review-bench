@@ -98,7 +98,7 @@ jobs:
           fi
       - name: build image (recorder, migrate, indexers)
         if: steps.have.outputs.skip != 'true'
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: deploy/Dockerfile
@@ -116,7 +116,7 @@ jobs:
           cache-to: type=gha,scope=rb,mode=max
       - name: web image
         if: steps.have.outputs.skip != 'true'
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: deploy/Dockerfile
