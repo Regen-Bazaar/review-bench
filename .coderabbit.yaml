@@ -1,0 +1,6 @@
+# Benchmark stand: review PRs into any base branch
+reviews:
+  auto_review:
+    enabled: true
+    drafts: false
+    base_branches: [".*"]
